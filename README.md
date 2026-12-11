@@ -209,9 +209,4 @@ git clone https://github.com/Davi-Profeta/Human-Resources-Management.git
 
 Modelagem relacional e SQL (JOINs, subconsultas, agregações) · CRUD completo · autenticação, sessões e níveis de acesso · prepared statements (PDO) · proteção CSRF · hash de senhas (PIN) · upload de arquivos · APIs JSON · gráficos com Chart.js · regras de negócio de RH (jornada, tolerância, vínculos, quadro ideal) · auditoria de dados · versionamento com Git.
 
-## 👨‍💻 Autoria
 
-Desenvolvido em equipe por **Davi Henrique Profeta Gomes** e colegas de turma, como trabalho final do curso de Aprendizagem Industrial em Assistente de Programação Web — **SENAI Centro de Treinamento da Tecnologia da Informação (Belo Horizonte/MG)**.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-PERFIL)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Davi-Profeta)
